@@ -1,6 +1,3 @@
-
-<!-- PROFILE HEADER -->
-
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:203A55,100:355C7D&height=220&section=header&text=Sheetal%20Ambre&fontSize=55&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%2F%20ML%20%7C%20RESEARCH%20%7C%20ENGINEERING&descAlignY=58&descSize=16&animation=fadeIn)
 
 <div align="center">
@@ -32,14 +29,50 @@ Currently spending a lot of time between research papers, experiments, Python sc
 
 ## 🔭 Things happening in my lab
 
-| Project | The question |
-|:--|:--|
-| 🗺️ **[AccessPulse](https://github.com/sheetalambre-ai/access-pulse)** | Can AI make accessibility information more actionable? |
-| 🧪 **[Uncertainty-Aware RAG](https://github.com/sheetalambre-ai/uncertainty-aware-rag)** | How do we know when an AI answer deserves our trust? |
-| ⚖️ **[Meta-Judge Routing](https://github.com/sheetalambre-ai/meta-judge-routing)** | Who evaluates the evaluator? |
-| 🧠 **[EEG Research](https://github.com/sheetalambre-ai/explainable-eeg)** | Can neural signals reveal meaningful information about language? |
+*Not just projects. Questions I'm trying to answer.*
 
-**Featured project:** [AccessPulse — From Map Pins to Open Doors](https://kaggle.com/competitions/gemini-4-sprints-pune-edition/writeups/accesspulse-from-map-pins-to-open-doors)
+### 🗺️ AccessPulse
+**From map pins to open doors.**
+
+Can AI make accessibility information more actionable?
+
+An AI-assisted accessibility intelligence platform exploring how people can discover barriers in physical places and turn observations into useful information.
+
+- AI-assisted accessibility analysis
+- Barrier discovery and human-reviewed findings
+- Mobility-aware accessibility information
+- Community updates and remediation workflows
+
+[Explore the GitHub repository ↗](https://github.com/sheetalambre-ai/access-pulse)
+
+[Read the Kaggle project write-up ↗](https://kaggle.com/competitions/gemini-4-sprints-pune-edition/writeups/accesspulse-from-map-pins-to-open-doors)
+
+### 🧪 Uncertainty-Aware RAG
+**A plausible answer isn't necessarily a reliable answer.**
+
+How do we know when an AI answer deserves our trust?
+
+Exploring retrieval-augmented generation through controlled experiments, evaluation methodology, uncertainty and failure analysis.
+
+[Explore the repository ↗](https://github.com/sheetalambre-ai/uncertainty-aware-rag)
+
+### ⚖️ Meta-Judge Routing
+**Who evaluates the evaluator?**
+
+Can AI evaluation become more dependable?
+
+Investigating judge routing and evaluation reliability in language-model-based systems.
+
+[Explore the repository ↗](https://github.com/sheetalambre-ai/meta-judge-routing)
+
+### 🧠 EEG × Language
+**Can neural signals reveal meaningful information about language?**
+
+Exploring EEG-based imagined-speech decoding, neural representations, signal-processing validity, linguistic grounding and cross-subject generalisation.
+
+Particularly interested in separating genuine neural information from confounds that can make decoding results look better than they really are.
+
+[Explore EEG research ↗](https://github.com/sheetalambre-ai/explainable-eeg)
 
 ---
 
@@ -63,11 +96,13 @@ Currently spending a lot of time between research papers, experiments, Python sc
               GROUNDED INFERENCE
 ```
 
-- 🧠 Computational neuroscience and EEG
-- 🗣️ Language models and linguistic grounding
-- 🔗 Multimodal learning and neural representations
-- 🔬 Experimental design and reproducibility
-- 🛡️ Robustness, uncertainty and explainable AI
+| Research area | Questions I keep exploring |
+|---|---|
+| 🧠 Computational neuroscience | What information can we extract from EEG? |
+| 🗣️ Language intelligence | How do we ground model outputs in evidence? |
+| 🔗 Multimodal AI | When does combining modalities genuinely help? |
+| 🔬 Experimental science | How do we distinguish real signals from misleading results? |
+| 🛡️ Reliable AI | How do intelligent systems behave outside their training distribution? |
 
 ---
 
@@ -87,25 +122,13 @@ Currently spending a lot of time between research papers, experiments, Python sc
 
 ---
 
-## 📊 The GitHub side of things
+## 🔬 Currently exploring
 
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sheetalambre-ai&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sheetalambre-ai&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sheetalambre-ai&theme=tokyonight&hide_border=true)
-
-![Profile Views](https://komarev.com/ghpvc/?username=sheetalambre-ai&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-## 🐍 Watch my contributions grow
-
-![Contribution Snake](https://raw.githubusercontent.com/sheetalambre-ai/sheetalambre-ai/output/github-contribution-grid-snake-dark.svg)
+- Grounding-aware EEG-to-language decoding.
+- Small language models and evidence-grounded inference.
+- Robustness and uncertainty in multimodal AI.
+- Research methods that distinguish genuine model capabilities from experimental shortcuts.
+- The intersection of machine learning and computational neuroscience.
 
 ---
 
@@ -115,6 +138,9 @@ Currently spending a lot of time between research papers, experiments, Python sc
 - If a model performs surprisingly well, investigate before celebrating.
 - Understanding a problem matters more than collecting tools.
 - Failure is useful when you can explain what it taught you.
+- Research should survive scrutiny. Engineering should survive real-world use.
+
+---
 
 ## 🌱 What's next?
 
@@ -130,7 +156,8 @@ Interested in research collaborations, open-source projects, and conversations a
 
 [Explore my repositories →](https://github.com/sheetalambre-ai?tab=repositories)
 
+[Read about AccessPulse →](https://kaggle.com/competitions/gemini-4-sprints-pune-edition/writeups/accesspulse-from-map-pins-to-open-doors)
+
 </div>
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:355C7D,50:203A55,100:101827&height=100&section=footer)
-
